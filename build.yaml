@@ -20,8 +20,8 @@
 ---
 include:
   - board: nice_nano_v2
-    shield: splitkb_aurora_sofle_left
-  - board: nice_nano_v2
-    shield: splitkb_aurora_sofle_right
-  - board: nice_nano_v2
     shield: settings_reset
+  - board: nice_nano@2//zmk
+    shield: sofle_left
+  - board: nice_nano@2//zmk
+    shield: sofle_right
